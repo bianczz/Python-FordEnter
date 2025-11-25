@@ -1,0 +1,10 @@
+nome= input("Digite seu nome: ")
+print("Seu nome e: ", nome)
+altura= float(input("Informe sua altura: "))
+idade= int(input("Infome sua idade: "))
+print("A altura de "+nome+" e ",altura)
+print("A idade de "+nome+" e ",idade)
+
+preco=float(input("Digite o valor da mercadoria: "))
+qtd=int(input("Digite a quantidade vendida: "))
+print("O valor total e: ",preco*qtd)
